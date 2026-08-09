@@ -1,0 +1,16 @@
+function getGuestName(){const p=new URLSearchParams(window.location.search);return p.get("to")||"Tamu Undangan";}
+document.getElementById("guestDisplay").textContent=getGuestName();
+
+function openInvitation(){const cover=document.getElementById("cover"),main=document.getElementById("main-content"),music=document.getElementById("weddingMusic"),button=document.getElementById("musicButton");cover.style.transition="1s";cover.style.opacity="0";setTimeout(()=>{cover.style.display="none";main.classList.remove("hidden");window.scrollTo(0,0)},1000);music.play().then(()=>button.classList.add("playing")).catch(()=>{});}
+function toggleMusic(){const music=document.getElementById("weddingMusic"),button=document.getElementById("musicButton");if(music.paused){music.play();button.classList.add("playing");button.innerHTML='<i class="bi bi-music-note"></i>'}else{music.pause();button.classList.remove("playing");button.innerHTML='<i class="bi bi-volume-mute"></i>'}}
+
+const weddingDate=new Date("December 20, 2026 08:00:00").getTime();
+const countdownTimer=setInterval(()=>{const distance=weddingDate-new Date().getTime();if(distance<=0){clearInterval(countdownTimer);["days","hours","minutes","seconds"].forEach(id=>document.getElementById(id).textContent="00");return}const days=Math.floor(distance/86400000),hours=Math.floor(distance%86400000/3600000),minutes=Math.floor(distance%3600000/60000),seconds=Math.floor(distance%60000/1000);document.getElementById("days").textContent=String(days).padStart(2,"0");document.getElementById("hours").textContent=String(hours).padStart(2,"0");document.getElementById("minutes").textContent=String(minutes).padStart(2,"0");document.getElementById("seconds").textContent=String(seconds).padStart(2,"0")},1000);
+
+function sendRSVP(){const name=document.getElementById("guestName").value.trim(),attendance=document.getElementById("attendance").value;if(!name)return alert("Silakan masukkan nama Anda.");if(!attendance)return alert("Silakan pilih konfirmasi kehadiran.");const phoneNumber="6281234567890";const message=`Assalamu'alaikum.\n\nSaya ${name} ingin mengonfirmasi bahwa saya ${attendance} pada acara pernikahan Andi & Siti.\n\nTerima kasih.`;window.open("https://wa.me/"+phoneNumber+"?text="+encodeURIComponent(message),"_blank");}
+function copyAccount(){const account=document.getElementById("accountNumber").innerText;navigator.clipboard.writeText(account).then(()=>alert("Nomor rekening berhasil disalin.")).catch(()=>alert("Nomor rekening: "+account));}
+
+const lightbox=document.getElementById("lightbox"),lightboxImage=document.getElementById("lightboxImage");document.querySelectorAll(".gallery-item img").forEach(image=>image.addEventListener("click",function(){lightboxImage.src=this.src;lightbox.classList.add("active");document.body.style.overflow="hidden"}));function closeLightbox(){lightbox.classList.remove("active");document.body.style.overflow=""}
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeLightbox()});
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting)entry.target.classList.add("show")}),{threshold:.15});
+document.querySelectorAll(".section-title,.person,.event-card,.timeline-item,.gallery-item,.rsvp-box,.bank-card").forEach(el=>{el.classList.add("fade-up");observer.observe(el)});

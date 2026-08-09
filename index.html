@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Pernikahan | dafa & dina</title>
+<meta name="description" content="Undangan Pernikahan Andi & Siti">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="cover" id="cover">
+  <div class="cover-overlay"></div>
+  <div class="cover-content">
+    <p class="small-title">THE WEDDING OF</p>
+    <h1>Dafa <span>&</span> Dina</h1>
+    <p class="cover-date">20 • 09 • 2026</p>
+    <p class="guest">Kepada Yth.<br><strong id="guestDisplay">Tamu Undangan</strong></p>
+    <button class="open-btn" onclick="openInvitation()"><i class="bi bi-envelope-open"></i> Buka Undangan</button>
+  </div>
+</section>
+
+<main id="main-content" class="hidden">
+
+<nav class="navbar">
+  <div class="nav-logo">D&D</div>
+  <div class="nav-menu">
+    <a href="#home"><i class="bi bi-house"></i><span>Home</span></a>
+    <a href="#mempelai"><i class="bi bi-heart"></i><span>Mempelai</span></a>
+    <a href="#acara"><i class="bi bi-calendar-heart"></i><span>Acara</span></a>
+    <a href="#galeri"><i class="bi bi-images"></i><span>Galeri</span></a>
+    <a href="#rsvp"><i class="bi bi-chat-heart"></i><span>RSVP</span></a>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="subtitle">THE WEDDING OF</p>
+    <h2>dafa & dina</h2>
+    <div class="ornament">❦</div>
+    <p>Minggu, 20 September 2026</p>
+    <a href="#acara" class="primary-btn">Lihat Detail Acara</a>
+  </div>
+</section>
+
+<section class="quote section">
+  <div class="container">
+    <div class="quote-icon"><i class="bi bi-quote"></i></div>
+    <p class="quote-text">"Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri, supaya kamu merasa tenteram di sisinya."</p>
+    <p class="quote-source">QS. Ar-Rum : 21</p>
+  </div>
+</section>
+
+<section class="section couple" id="mempelai">
+  <div class="container">
+    <div class="section-title"><p>THE BRIDE & GROOM</p><h2>Mempelai</h2><div class="line"></div></div>
+    <div class="couple-wrapper">
+      <div class="person">
+        <div class="person-image"><img src="images/pria.png" alt="Dafa"></div>
+        <h3>Muhammad Dafa Afriza</h3>
+        <p class="role">Putra dari</p>
+        <p>Bapak Sunariyo<br>& Ibu Nurazizah</p>
+      </div>
+      <div class="ampersand">&</div>
+      <div class="person">
+        <div class="person-image"><img src="images/wanita.png" alt="Dina"></div>
+        <h3>Ramahdina Savitri</h3>
+        <p class="role">Putri dari</p>
+        <p>Bapak Bambang<br>& Ibu saiduna</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="countdown-section">
+  <div class="container countdown-content">
+    <p>MENUJU HARI BAHAGIA</p>
+    <h2>20 September 2026</h2>
+    <div class="countdown">
+      <div class="count-box"><span id="days">00</span><small>Hari</small></div>
+      <div class="count-box"><span id="hours">00</span><small>Jam</small></div>
+      <div class="count-box"><span id="minutes">00</span><small>Menit</small></div>
+      <div class="count-box"><span id="seconds">00</span><small>Detik</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="section event" id="acara">
+  <div class="container">
+    <div class="section-title"><p>SAVE THE DATE</p><h2>Detail Acara</h2><div class="line"></div></div>
+    <div class="event-wrapper">
+      <div class="event-card">
+        <div class="event-icon"><i class="bi bi-moon-stars"></i></div>
+        <h3>Akad Nikah</h3>
+        <div class="event-info">
+          <p><i class="bi bi-calendar3"></i> Minggu, 20 September 2026</p>
+          <p><i class="bi bi-clock"></i> 08.00 - 10.00 WIB</p>
+          <p><i class="bi bi-geo-alt"></i> Masjid Al-madinah Dompet Dhuafa</p>
+        </div>
+        <a href="https://maps.app.goo.gl/kFP6vsTKsc5Ej1kr5?g_st=aw" target="_blank" class="secondary-btn"><i class="bi bi-map"></i> Lihat Lokasi</a>
+      </div>
+      <div class="event-card">
+        <div class="event-icon"><i class="bi bi-stars"></i></div>
+        <h3>Resepsi</h3>
+        <div class="event-info">
+          <p><i class="bi bi-calendar3"></i> Minggu, 20 Desember 2026</p>
+          <p><i class="bi bi-clock"></i> 11.00 - 14.00 WIB</p>
+          <p><i class="bi bi-geo-alt"></i> Gedung Masjid Al-madinah Dompet Dhuafa</p>
+        </div>
+        <a href="https://maps.app.goo.gl/kFP6vsTKsc5Ej1kr5?g_st=aw" target="_blank" class="secondary-btn"><i class="bi bi-map"></i> Lihat Lokasi</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section story">
+  <div class="container">
+    <div class="section-title"><p>OUR JOURNEY</p><h2>Love Story</h2><div class="line"></div></div>
+    <div class="timeline">
+      <div class="timeline-item"><div class="timeline-date">2022</div><div class="timeline-content"><h3>Pertama Bertemu</h3><p>Berawal dari sebuah pertemuan sederhana yang kemudian menjadi awal perjalanan panjang kami.</p></div></div>
+      <div class="timeline-item"><div class="timeline-date">2024</div><div class="timeline-content"><h3>Mulai Serius</h3><p>Kami mulai mengenal satu sama lain lebih dalam dan memutuskan menjalani hubungan dengan lebih serius.</p></div></div>
+      <div class="timeline-item"><div class="timeline-date">2026</div><div class="timeline-content"><h3>Menuju Pernikahan</h3><p>Dengan penuh rasa syukur, kami memutuskan untuk melangkah ke jenjang pernikahan.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section gallery" id="galeri">
+  <div class="container">
+    <div class="section-title"><p>OUR MOMENTS</p><h2>Galeri</h2><div class="line"></div></div>
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="images/foto1.jpeg" alt="Foto 1"></div>
+      <div class="gallery-item"><img src="images/foto2.jpeg" alt="Foto 2"></div>
+      <div class="gallery-item"><img src="images/foto3.jpeg" alt="Foto 3"></div>
+      <div class="gallery-item"><img src="images/foto4.jpeg" alt="Foto 4"></div>
+      <div class="gallery-item"><img src="images/foto5.jpeg" alt="Foto 5"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section rsvp" id="rsvp">
+  <div class="container">
+    <div class="section-title"><p>RSVP</p><h2>Konfirmasi Kehadiran</h2><div class="line"></div></div>
+    <div class="rsvp-box">
+      <p>Mohon konfirmasi kehadiran Anda melalui WhatsApp.</p>
+      <input type="text" id="guestName" placeholder="Nama Anda">
+      <select id="attendance">
+        <option value="">Pilih Kehadiran</option>
+        <option value="Hadir">Saya akan hadir</option>
+        <option value="Tidak Hadir">Saya tidak dapat hadir</option>
+      </select>
+      <button onclick="sendRSVP()" class="primary-btn"><i class="bi bi-whatsapp"></i> Kirim Konfirmasi</button>
+    </div>
+  </div>
+</section>
+
+<section class="section gift">
+  <div class="container">
+    <div class="section-title"><p>WEDDING GIFT</p><h2>Amplop Digital</h2><div class="line"></div></div>
+    <p class="gift-description">Doa restu Anda merupakan hadiah terindah bagi kami. Namun apabila ingin memberikan tanda kasih, dapat melalui rekening berikut.</p>
+    <div class="bank-card">
+      <div class="bank-logo">BCA</div>
+      <p>No. Rekening</p>
+      <h3><span id="accountNumber">7005331072</span></h3>
+      <p>a.n. Muhammad Dafa Afriza</p>
+      <button onclick="copyAccount()" class="secondary-btn"><i class="bi bi-copy"></i> Salin Nomor Rekening</button>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="closing-content">
+    <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+    <h2>Dafa & Dina</h2>
+    <div class="ornament">❦</div>
+    <p>Sampai jumpa di hari bahagia kami.</p>
+  </div>
+</section>
+
+<footer>
+  <p>Made with ❤️ for Dafa & Dina</p>
+  <small>© 2026 Wedding Invitation</small>
+</footer>
+
+</main>
+
+<audio id="weddingMusic" loop><source src="music/wedding.mp3" type="audio/mpeg"></audio>
+<button id="musicButton" class="music-button" onclick="toggleMusic()"><i class="bi bi-music-note"></i></button>
+
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+  <span class="close-lightbox">&times;</span>
+  <img id="lightboxImage" src="" alt="Gallery">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
